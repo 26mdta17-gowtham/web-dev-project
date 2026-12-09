@@ -1,0 +1,405 @@
+<!DOCTYPE html>
+<html lang="en" class="bg-charcoal">
+
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>SoleStyle — Premium Footwear, In Every Angle</title>
+  <meta name="description"
+    content="SoleStyle is a premium sneaker boutique. Explore performance and lifestyle footwear with immersive 360-degree and zoom product views." />
+  <meta name="theme-color" content="#161512" />
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600&family=Space+Grotesk:wght@500;600;700&display=swap"
+    rel="stylesheet" />
+  <link rel="stylesheet" href="css/styles.css" />
+</head>
+
+<body>
+  <!-- Header -->
+  <header class="site-header" id="siteHeader">
+    <div class="wrap header-inner">
+      <a href="#top" class="logo" aria-label="SoleStyle home">
+        SOLE<span>STYLE</span>
+      </a>
+      <nav class="main-nav" aria-label="Primary">
+        <a href="#featured">360° Collection</a>
+        <a href="#customStudioEntry">Customize</a>
+        <div class="nav-dropdown" id="navDropdown">
+          <button class="nav-dropdown-btn" id="navDropdownBtn" aria-expanded="false">
+            Categories <span class="nav-arrow">▾</span>
+          </button>
+          <div class="nav-dropdown-menu" id="navDropdownMenu">
+            <a href="#catalog" data-cat-link="all">All Shoes <span class="cat-count-pill">6</span></a>
+            <a href="#catalog" data-cat-link="sneakers">Sneakers <span class="cat-count-pill">3</span></a>
+            <a href="#catalog" data-cat-link="baseball">Baseball &amp; Court <span class="cat-count-pill">1</span></a>
+            <a href="#catalog" data-cat-link="hightop">High-Top <span class="cat-count-pill">1</span></a>
+            <a href="#catalog" data-cat-link="trail">Trail &amp; Outdoor <span class="cat-count-pill">1</span></a>
+          </div>
+        </div>
+        <a href="#catalog">All Shoes</a>
+        <a href="#story">The Craft</a>
+      </nav>
+      <div class="header-actions">
+        <a href="auth.html" id="authLink" style="color: var(--cream); font-weight: 600; text-decoration: none; font-size: 0.95rem; margin-right: 12px; display: inline-flex; align-items: center;">
+          <svg width="18" height="18" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" style="margin-right:6px;"><path d="M20 21v-2a4 4 0 0 0-4-4H8a4 4 0 0 0-4 4v2"/><circle cx="12" cy="7" r="4"/></svg>
+          Account
+        </a>
+        <button class="theme-toggle-btn" id="themeToggleBtn" aria-label="Toggle dark and light mode" title="Switch theme">
+          <!-- Minimalist Celestial Morph (Sun / Moon) -->
+          <svg class="theme-morph-icon" width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2" stroke-linecap="round" stroke-linejoin="round" aria-hidden="true">
+            <mask id="themeMoonMask">
+              <rect x="0" y="0" width="100%" height="100%" fill="white" />
+              <circle class="mask-moon-cut" cx="17" cy="7" r="5.5" fill="black" />
+            </mask>
+            <circle class="theme-orb" cx="12" cy="12" r="5" fill="currentColor" mask="url(#themeMoonMask)" />
+            <g class="theme-rays" stroke="currentColor" stroke-width="2">
+              <line x1="12" y1="1" x2="12" y2="3" />
+              <line x1="12" y1="21" x2="12" y2="23" />
+              <line x1="4.22" y1="4.22" x2="5.64" y2="5.64" />
+              <line x1="18.36" y1="18.36" x2="19.78" y2="19.78" />
+              <line x1="1" y1="12" x2="3" y2="12" />
+              <line x1="21" y1="12" x2="23" y2="12" />
+              <line x1="4.22" y1="19.78" x2="5.64" y2="18.36" />
+              <line x1="18.36" y1="5.64" x2="19.78" y2="4.22" />
+            </g>
+            <circle class="theme-star" cx="19" cy="5" r="1" fill="currentColor" />
+          </svg>
+        </button>
+        <button class="cart-btn" id="cartBtn" aria-label="Open cart">
+          <svg width="20" height="20" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            aria-hidden="true">
+            <path d="M6 2 3 6v14a2 2 0 0 0 2 2h14a2 2 0 0 0 2-2V6l-3-4Z" />
+            <path d="M3 6h18" />
+            <path d="M16 10a4 4 0 0 1-8 0" />
+          </svg>
+          <span class="cart-count" id="cartCount" aria-live="polite">0</span>
+        </button>
+      </div>
+    </div>
+  </header>
+
+  <main id="top">
+    <!-- Hero -->
+    <section class="hero" aria-labelledby="heroHeading">
+      <div class="wrap hero-grid">
+        <div class="hero-copy">
+          <p class="eyebrow">Studio-grade product views</p>
+          <h1 id="heroHeading">
+            See every <span class="accent">angle</span> before you commit.
+          </h1>
+          <p class="hero-sub">
+            A curated house of premium footwear. Spin our featured silhouettes
+            in full 360°, zoom into the stitching, then make it yours.
+          </p>
+          <div class="hero-actions">
+            <a href="#featured" class="btn btn-primary">Explore 360° Collection</a>
+            <a href="#catalog" class="btn btn-ghost">Browse all</a>
+          </div>
+        </div>
+        <div class="hero-media">
+          <img src="public/images/hero.png"
+            alt="Premium bone and charcoal running shoe floating against a dark backdrop" />
+        </div>
+      </div>
+    </section>
+
+    <!-- Featured (360) -->
+    <section class="section" id="featured" aria-labelledby="featuredHeading">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">Drag to rotate · Hover to zoom</p>
+            <h2 id="featuredHeading">The 360° Collection</h2>
+          </div>
+          <p class="section-note">
+            Three hero silhouettes captured across eight angles. Grab and spin.
+          </p>
+        </div>
+        <div class="grid grid-3" id="featuredGrid"></div>
+      </div>
+    </section>
+
+    <section class="custom-entry" id="customStudioEntry" aria-labelledby="customStudioHeading">
+      <div class="wrap custom-entry-layout">
+        <div class="custom-entry-copy">
+          <p class="eyebrow">The Custom Studio</p>
+          <h2 id="customStudioHeading">Make the details yours.</h2>
+          <p>Choose your laces, insole color, material finish and a finishing charm. See each choice on your pair before it goes in the cart.</p>
+          <button class="btn btn-primary" id="launchCustomStudio">Open Custom Studio</button>
+        </div>
+        <div class="custom-entry-art" aria-hidden="true">
+          <span class="custom-entry-index">01 / PERSONALIZE</span>
+          <img src="public/images/aether/00.png" alt="" />
+          <div class="custom-entry-swatches"><i></i><i></i><i></i><span>YOUR COLORS</span></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Catalog -->
+    <section class="section section-alt" id="catalog" aria-labelledby="catalogHeading">
+      <div class="wrap">
+        <div class="section-head">
+          <div>
+            <p class="eyebrow">The full range</p>
+            <h2 id="catalogHeading">Every Shoe</h2>
+          </div>
+          <p class="section-note">Tap any pair for detail, zoom and sizing.</p>
+        </div>
+
+        <!-- Category Filter Bar -->
+        <div class="category-bar" id="categoryBar" role="tablist" aria-label="Filter shoes by category">
+          <button class="cat-pill active" data-cat="all" role="tab" aria-selected="true">
+            All Shoes <span class="cat-num">6</span>
+          </button>
+          <button class="cat-pill" data-cat="sneakers" role="tab" aria-selected="false">
+            👟 Sneakers <span class="cat-num">3</span>
+          </button>
+          <button class="cat-pill" data-cat="baseball" role="tab" aria-selected="false">
+            ⚾ Baseball &amp; Court <span class="cat-num">1</span>
+          </button>
+          <button class="cat-pill" data-cat="hightop" role="tab" aria-selected="false">
+            🥾 High-Top <span class="cat-num">1</span>
+          </button>
+          <button class="cat-pill" data-cat="trail" role="tab" aria-selected="false">
+            🌲 Trail &amp; Outdoor <span class="cat-num">1</span>
+          </button>
+        </div>
+
+        <div class="grid grid-3" id="catalogGrid"></div>
+      </div>
+    </section>
+
+    <!-- Story -->
+    <section class="section story" id="story" aria-labelledby="storyHeading">
+      <div class="wrap story-grid">
+        <div>
+          <p class="eyebrow">The Craft</p>
+          <h2 id="storyHeading">Obsessed with the details you can only see up close.</h2>
+        </div>
+        <div class="story-cols">
+          <div class="story-col">
+            <span class="story-num">01</span>
+            <h3>Immersive views</h3>
+            <p>Full 360° turntables and deep zoom on our featured drops, so nothing is left to imagination.</p>
+          </div>
+          <div class="story-col">
+            <span class="story-num">02</span>
+            <h3>Considered materials</h3>
+            <p>Full-grain leathers, engineered knits and water-resistant suedes, chosen to last.</p>
+          </div>
+          <div class="story-col">
+            <span class="story-num">03</span>
+            <h3>Free returns</h3>
+            <p>30 days to change your mind. On the house, every time.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="wrap footer-inner">
+      <span class="logo">SOLE<span>STYLE</span></span>
+      <!-- <p>Built as a static demo store — HTML, CSS &amp; JavaScript. Cart saved to your browser.</p> -->
+    </div>
+  </footer>
+
+  <!-- Product detail overlay -->
+  <div class="overlay" id="detailOverlay" role="dialog" aria-modal="true" aria-labelledby="detailName" hidden>
+    <div class="overlay-backdrop" data-close-detail></div>
+    <div class="detail-panel">
+      <button class="icon-close" data-close-detail aria-label="Close product view">
+        <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+          aria-hidden="true">
+          <path d="M18 6 6 18M6 6l12 12" />
+        </svg>
+      </button>
+      <div class="detail-body" id="detailBody"><!-- filled by JS --></div>
+    </div>
+  </div>
+
+  <!-- Customization studio -->
+  <div class="overlay customizer-overlay" id="customizerOverlay" role="dialog" aria-modal="true" aria-labelledby="customizerTitle" hidden>
+    <div class="overlay-backdrop" data-close-customizer></div>
+    <section class="customizer-panel">
+      <header class="customizer-header">
+        <div>
+          <p class="eyebrow">SoleStyle / Custom Studio</p>
+          <h2 id="customizerTitle">Make it yours.</h2>
+        </div>
+        <button class="icon-close" data-close-customizer aria-label="Close customization studio">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6" aria-hidden="true"><path d="M18 6 6 18M6 6l12 12" /></svg>
+        </button>
+      </header>
+      <div class="customizer-layout">
+        <div class="customizer-preview-column">
+          <div class="customizer-preview" id="customizerPreview" data-material="standard" data-charm="none">
+            <img id="customizerShoeImage" src="public/images/aether/00.png" alt="Live shoe customization preview" />
+            <canvas class="customizer-charm-canvas" id="customizerCharmCanvas" aria-hidden="true" hidden></canvas>
+            <span class="customizer-live-label">LIVE PREVIEW</span>
+          </div>
+          <div class="customizer-preview-details">
+            <div class="customizer-lace-zoom" id="customizerLaceZoom">
+              <div class="customizer-insole-heading"><span>LACE / MACRO DETAIL</span><strong id="customizerLaceName">Charcoal</strong></div>
+              <svg class="customizer-lace-art" id="customizerLaceArt" viewBox="400 350 360 190" role="img" aria-label="Magnified shoe laces">
+                <image id="customizerLaceImage" x="0" y="0" width="1024" height="1024" preserveAspectRatio="none" />
+                <path class="lace-trace-shadow" id="laceTraceShadowOne" />
+                <path class="lace-trace-color" id="laceTraceColorOne" />
+                <path class="lace-trace-shadow" id="laceTraceShadowTwo" />
+                <path class="lace-trace-color" id="laceTraceColorTwo" />
+              </svg>
+              <span class="insole-zoom-tag">COLOR PREVIEW</span>
+            </div>
+            <div class="customizer-insole-zoom" id="customizerInsoleZoom">
+              <div class="customizer-insole-heading"><span>INSOLE / CLOSE DETAIL</span><strong id="customizerInsoleName">Cloud</strong></div>
+              <svg class="customizer-insole-art" viewBox="0 0 340 170" role="img" aria-label="SoleStyle branded insole close-up">
+                <path class="insole-shape" d="M164 11C199 8 232 23 252 46c19 22 36 47 23 63-10 13-34 17-52 23-22 8-25 26-53 27-31 1-37-17-57-25-20-7-45-14-51-31-7-20 13-45 31-64 20-21 43-27 71-28Z" />
+                <path class="insole-stitch" d="M164 22c28-2 55 11 72 31 16 18 28 36 20 47-8 10-29 14-43 19-20 7-25 22-44 23-22 1-29-14-47-21-16-6-36-11-41-24-5-15 13-36 28-52 16-17 33-22 55-23Z" />
+                <text class="insole-brand" x="170" y="78" text-anchor="middle">SOLESTYLE</text>
+                <text class="insole-model" x="170" y="96" text-anchor="middle">CLOUDFOAM FOOTBED</text>
+                <text class="insole-size" x="170" y="116" text-anchor="middle">DESIGNED FOR YOUR STRIDE</text>
+              </svg>
+              <span class="insole-zoom-tag">2× DETAIL</span>
+            </div>
+            <div class="material-preview"><span>UPPER FINISH</span><strong id="customizerMaterialName">Original</strong></div>
+          </div>
+        </div>
+        <div class="customizer-controls">
+          <label class="customizer-product-field" id="customizerProductField" for="customizerProduct">
+            <span>Choose your pair</span>
+            <select id="customizerProduct"></select>
+          </label>
+          <div class="customizer-size-field" id="customizerSizeField">
+            <span class="customizer-label">Size (US)</span>
+            <div class="custom-size-options" id="customizerSizes"></div>
+            <p class="customizer-error" id="customizerSizeError" role="alert" hidden>Select a size to continue.</p>
+          </div>
+          <div id="customizerOptions"></div>
+        </div>
+      </div>
+      <footer class="customizer-footer">
+        <div><span>Customization</span><strong id="customizerPrice">+$0</strong></div>
+        <button class="btn btn-primary" id="customizerDone">Done · Go to Cart</button>
+      </footer>
+    </section>
+  </div>
+
+  <!-- Cart drawer -->
+  <div class="overlay" id="cartOverlay" role="dialog" aria-modal="true" aria-label="Shopping cart" hidden>
+    <div class="overlay-backdrop" data-close-cart></div>
+    <aside class="cart-drawer">
+      <div class="cart-head">
+        <h2>Your Cart</h2>
+        <button class="icon-close" data-close-cart aria-label="Close cart">
+          <svg width="22" height="22" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6"
+            aria-hidden="true">
+            <path d="M18 6 6 18M6 6l12 12" />
+          </svg>
+        </button>
+      </div>
+      <div class="cart-items" id="cartItems"></div>
+      <div class="cart-foot" id="cartFoot"></div>
+    </aside>
+    <!-- Razorpay Fake / Test Mode Modal -->
+    <div class="overlay rzp-overlay" id="rzpOverlay" role="dialog" aria-modal="true" aria-label="Razorpay Checkout"
+      hidden>
+      <div class="overlay-backdrop" id="closeRzpBackdrop"></div>
+      <div class="rzp-card">
+        <div class="rzp-ribbon">TEST MODE</div>
+        <button class="rzp-close" id="closeRzpBtn" aria-label="Cancel Payment">✕</button>
+
+        <div class="rzp-header">
+          <div class="rzp-brand">
+            <div class="rzp-brand-logo">SS</div>
+            <div>
+              <h3>SoleStyle Store</h3>
+              <p>Sample Checkout API</p>
+            </div>
+          </div>
+          <div class="rzp-amount" id="rzpAmountDisplay">$0.00</div>
+        </div>
+
+        <div class="rzp-body">
+          <div class="rzp-tabs">
+            <button class="rzp-tab active" data-tab="card">💳 Cards</button>
+            <button class="rzp-tab" data-tab="upi">📱 UPI / QR</button>
+            <button class="rzp-tab" data-tab="netbanking">🏦 Netbanking</button>
+          </div>
+
+          <div class="rzp-pane" id="rzpPane-card">
+            <div class="rzp-field">
+              <label>Card Number (Demo Test Card)</label>
+              <input type="text" value="4111 •••• •••• 1111" readonly />
+            </div>
+            <div class="rzp-grid-2">
+              <div class="rzp-field">
+                <label>Expiry</label>
+                <input type="text" value="12 / 28" readonly />
+              </div>
+              <div class="rzp-field">
+                <label>CVV</label>
+                <input type="text" value="•••" readonly />
+              </div>
+            </div>
+          </div>
+
+          <div class="rzp-pane" id="rzpPane-upi" style="display:none;">
+            <div class="rzp-upi-view">
+              <div class="rzp-qr-box">
+                <svg width="40" height="40" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="1.6">
+                  <rect x="3" y="3" width="7" height="7" />
+                  <rect x="14" y="3" width="7" height="7" />
+                  <rect x="14" y="14" width="7" height="7" />
+                  <rect x="3" y="14" width="7" height="7" />
+                </svg>
+                <span>Sample QR</span>
+              </div>
+              <p>Scan with any UPI App or tap Pay to simulate</p>
+            </div>
+          </div>
+
+          <div class="rzp-pane" id="rzpPane-netbanking" style="display:none;">
+            <div class="rzp-bank-list">
+              <span class="rzp-bank-pill active">HDFC Bank</span>
+              <span class="rzp-bank-pill">ICICI Bank</span>
+              <span class="rzp-bank-pill">State Bank of India</span>
+              <span class="rzp-bank-pill">Axis Bank</span>
+            </div>
+          </div>
+
+          <!-- Loading / Success State -->
+          <div class="rzp-loading" id="rzpLoading" style="display:none;">
+            <div class="rzp-spinner"></div>
+            <p id="rzpLoadingText">Simulating Razorpay Test Payment...</p>
+          </div>
+        </div>
+
+        <div class="rzp-footer">
+          <button class="btn btn-primary btn-block rzp-btn" id="rzpConfirmPay">
+            <span>🔒</span> Pay <span id="rzpPayBtnAmount">$0.00</span>
+          </button>
+          <div class="rzp-footer-tag">
+            <svg width="15" height="15" viewBox="0 0 24 24" fill="#0c2340">
+              <path d="M12 1L3 5v6c0 5.55 3.84 10.74 9 12 5.16-1.26 9-6.45 9-12V5l-9-4z" />
+            </svg>
+            Secured by <strong>Razorpay</strong> (Fake Test Mode)
+          </div>
+        </div>
+      </div>
+    </div>
+
+    <!-- Toast -->
+    <div class="toast" id="toast" role="status" aria-live="polite"></div>
+
+    <script src="https://checkout.razorpay.com/v1/checkout.js"></script>
+    <script src="js/data.js"></script>
+    <script src="js/app.js"></script>
+    <script type="importmap">
+      { "imports": { "three": "/node_modules/three/build/three.module.js" } }
+    </script>
+    <script type="module" src="js/charm3d.js"></script>
+</body>
+
+</html>
